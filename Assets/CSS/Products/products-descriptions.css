@@ -1,0 +1,61 @@
+.hidden {
+    display: none;
+}
+
+#detalhes-produto {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#detalhes-produto #conteudo-detalhes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+#detalhes-produto #conteudo-detalhes img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 8px;
+}
+
+#detalhes-produto h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+#detalhes-produto p {
+    font-size: 1.2em;
+    color: #666;
+    text-align: center;
+}
+
+#voltar-produtos {
+    background: #ccc;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Botão do WhatsApp */
+.botao-whatsapp {
+    background-color: #25d366;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

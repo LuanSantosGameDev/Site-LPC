@@ -1,0 +1,40 @@
+#lista-produtos {
+    display: flex;
+    /* Mudança para flexbox */
+    flex-direction: column;
+    gap: 40px;
+    /* Aumenta o espaço entre as categorias */
+    padding-top: 20px;
+}
+
+#lista-produtos h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.produtos-por-categoria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card-produto {
+    text-align: center;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card-produto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .produtos-por-categoria {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}

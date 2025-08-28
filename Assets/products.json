@@ -1,0 +1,48 @@
+[
+    {
+        "id": "1",
+        "nome": "Smart TV Samsung",
+        "valor": "R$ 2.500,00",
+        "imagem": "https://img.freepik.com/vetores-premium/tela-de-tv-em-branco-do-monitor-k-ultra-hd-realista_152104-948.jpg",
+        "descricao_detalhada": "Esta Smart TV possui resolução 4K, tecnologia HDR e um processador poderoso para uma experiência de cinema em casa. Perfeita para filmes e jogos.",
+        "imagens_carrossel": [
+            "https://img.freepik.com/vetores-premium/tela-de-tv-em-branco-do-monitor-k-ultra-hd-realista_152104-948.jpg",
+            "https://img.freepik.com/vetores-premium/monitor-de-tv-inteligente-com-tela-em-branco-k-ultra-hd_152104-949.jpg"
+        ]
+    },
+    {
+        "id": "2",
+        "nome": "Apple Watch Ultra",
+        "valor": "R$ 8.000,00",
+        "imagem": "https://img.freepik.com/vetores-premium/relogio-digital-com-visor-branco_152104-955.jpg",
+        "descricao_detalhada": "O Apple Watch Ultra é robusto, capaz e foi projetado para aventureiros. Com uma bateria de longa duração e resistência a impactos, ele é o companheiro ideal para qualquer expedição.",
+        "imagens_carrossel": [
+            "https://img.freepik.com/vetores-premium/relogio-digital-com-visor-branco_152104-955.jpg",
+            "https://img.freepik.com/vetores-premium/relogio-digital-com-visor-preto_152104-956.jpg"
+        ]
+    },
+    {
+        "id": "3",
+        "nome": "Notebook Dell G15",
+        "valor": "R$ 5.100,00",
+        "imagem": "https://img.freepik.com/vetores-premium/tela-de-tv-em-branco-do-monitor-k-ultra-hd-realista_152104-948.jpg",
+        "descricao_detalhada": "Potente notebook gamer com processador Intel Core i7, placa de vídeo dedicada e 16GB de RAM. Ideal para jogos e tarefas pesadas.",
+        "imagens_carrossel": []
+    },
+    {
+        "id": "4",
+        "nome": "iPhone 15 Pro",
+        "valor": "R$ 9.000,00",
+        "imagem": "https://img.freepik.com/vetores-premium/tela-de-tv-em-branco-do-monitor-k-ultra-hd-realista_152104-948.jpg",
+        "descricao_detalhada": "O mais novo modelo da Apple, com câmera tripla, chip A17 Bionic e corpo de titânio. Uma experiência de uso incomparável.",
+        "imagens_carrossel": []
+    },
+    {
+        "id": "5",
+        "nome": "Fone de Ouvido Sony",
+        "valor": "R$ 750,00",
+        "imagem": "https://img.freepik.com/vetores-premium/tela-de-tv-em-branco-do-monitor-k-ultra-hd-realista_152104-948.jpg",
+        "descricao_detalhada": "Fone de ouvido com cancelamento de ruído e alta fidelidade de áudio. Perfeito para imersão em músicas e podcasts.",
+        "imagens_carrossel": []
+    }
+]

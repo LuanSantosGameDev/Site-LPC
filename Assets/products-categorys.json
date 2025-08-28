@@ -1,0 +1,19 @@
+[
+    {
+        "categoria": "Eletronicos",
+        "produtos": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ]
+    },
+    {
+        "categoria": "Portateis",
+        "produtos": [
+            "2",
+            "4",
+            "5"
+        ]
+    }
+]
